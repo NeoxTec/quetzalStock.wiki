@@ -1,0 +1,1 @@
+Crear un sistema de punto de venta denominada Quetzalstock el cual tendrá como funciones manejar las ventas, compras, inventario, proveedores, empleados y clientes de la ferretería ACME implementando una página web para su publicidad.
